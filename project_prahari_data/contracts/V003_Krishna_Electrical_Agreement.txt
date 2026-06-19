@@ -1,0 +1,43 @@
+SERVICES AND SUPPLY AGREEMENT
+Reference: BR/V003/2024
+
+PARTIES:
+(1) BUILDRIGHT MANUFACTURING PRIVATE LIMITED, a company incorporated under the Companies Act 2013 (CIN: U28920KA2012PTC065432), having its registered office at Plot 14, Hosur Road Industrial Estate, Bengaluru 560100 (hereinafter "BUILDRIGHT").
+
+(2) KRISHNA ELECTRICAL COMPONENTS, having its principal place of business at Chennai, Tamil Nadu, bearing GSTIN 33AAECK4567L1Z8 (hereinafter "SUPPLIER").
+
+WHEREAS BUILDRIGHT desires to procure Electrical Parts from the SUPPLIER on the terms set forth herein, the Parties agree as follows:
+
+1. EFFECTIVE DATE: 2024-01-01
+2. EXPIRY DATE: 2025-12-31
+3. ESTIMATED ANNUAL VALUE: Rupees 5,100,000 (INR)
+
+CLAUSE 4 - PAYMENT
+4.1 Payment shall be made within 60 (thirty/sixty) days of receipt of tax invoice and goods acceptance note, whichever is later.
+4.2 Delayed payment shall attract interest at 12% per annum.
+
+CLAUSE 5 - QUALITY AND WARRANTY
+5.1 The SUPPLIER warrants that goods shall conform to specifications.
+5.2 Defect Ceiling: A cumulative defect rate exceeding 1.5% in any rolling quarter shall constitute a material breach entitling BUILDRIGHT to pursue remedies under Clause 9.3.
+
+CLAUSE 6 - DELIVERY
+6.1 Time is of the essence. Delays beyond 7 working days from the expected delivery date shall trigger liquidated damages at 0.5% per day, capped at 10% of PO value.
+
+CLAUSE 7 - FORCE MAJEURE
+Standard force majeure applies. Notification within 7 days of event.
+
+CLAUSE 8 - EXCLUSIVITY
+No exclusivity. Both Parties are free to engage other supply arrangements.
+
+CLAUSE 9 - TERM, RENEWAL, AND TERMINATION
+9.1 Term: From Effective Date to Expiry Date.
+Clause 9.2: Renewal. Unless terminated in accordance with Clause 9.3, this Agreement shall renew automatically on 2025-12-01 for a further period of twelve (12) months on the same terms and conditions. Either Party may elect not to renew by serving written notice no less than 45 days before the renewal date.
+9.3 Termination for Cause: Either Party may terminate for material breach not cured within 30 days of written notice. BUILDRIGHT may terminate with 45 days notice for convenience.
+
+CLAUSE 10 - GOVERNING LAW
+Indian law. Karnataka High Court jurisdiction.
+
+EXECUTED on 2024-01-01.
+
+For BUILDRIGHT: _______________________
+For Krishna Electrical Components: _______________________

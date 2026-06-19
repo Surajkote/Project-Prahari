@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-core
+langchain-groq
+pandas
+openpyxl
+streamlit
+python-dotenv
+python-docx
+humanize

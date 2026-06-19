@@ -1,0 +1,19 @@
+SUPPLY AGREEMENT
+Between: BuildRight Manufacturing Pvt Ltd
+And: Patel Plastics Pvt Ltd
+GSTIN: 24AAICP4321S1Z0
+
+Term: 2024-06-01 to 2026-05-31
+Annual Value: INR 1,700,000
+
+1. Supply: Plastic Components as per purchase orders
+2. Payment: 30 days net from invoice
+3. Quality: Defect rate should stay under 2.5%. Breaches trigger 5 percent credit on bad invoices.
+4. Delivery: If delay exceeds 7 days, 0.5 percent per day penalty applies, max 10 percent of PO value.
+5. Termination: Either party can end with 30 days written notice.
+6. Renewal: No auto-renewal. New agreement required for continuation after expiry.
+7. Exclusivity: None.
+8. Governing Law: India, Bengaluru courts.
+
+Signed: BuildRight: __________  |  Patel Plastics Pvt Ltd: __________
+Date: 2024-06-01

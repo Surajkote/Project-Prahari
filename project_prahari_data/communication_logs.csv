@@ -1,0 +1,66 @@
+thread_id,message_seq,vendor_id,from_party,sender,timestamp,body
+TH-001,1,V001,vendor,Anil Rao <anil@raoprecision.in>,2025-05-14 10:22,"Dear Procurement Team, As part of our quarterly review, I wanted to share that we have upgraded our CMM inspection for all precision shafts starting May batch. We have added two extra QC gates. Happy to share the updated quality plan for your records. We are also passing a 3% bulk discount on annual commits over 5000 units if that is of interest. Warm regards, Anil Rao, Director"
+TH-001,2,V001,buyer,Procurement <procurement@buildright.in>,2025-05-14 17:15,"Hi Anil, thanks for the update. Please share the revised QAP. We will consider the bulk commit for FY26 planning. Can we schedule a plant visit in June?"
+TH-001,3,V001,vendor,Anil Rao,2025-05-15 09:08,Visit confirmed for June 12. I will circulate agenda by end of week. QAP attached.
+TH-002,1,V001,buyer,Procurement,2025-07-22 11:30,"Anil, QC flagged 3 pieces out of 450 with surface finish below spec in today's delivery. Please investigate."
+TH-002,2,V001,vendor,Anil Rao,2025-07-22 14:05,"Apologies. I have already pulled the batch records. Issue traced to a tool wear event on Machine 4 that our morning check missed. Root cause: inspection frequency on that machine was 4 hours, we are moving to hourly effective immediately. Replacement parts dispatched tonight by courier, no charge. Will send 8D report by Thursday."
+TH-002,3,V001,vendor,Anil Rao,2025-07-24 16:40,"8D report attached. Permanent corrective action: new SOP signed by production head, updated PFMEA circulated to team. We are also crediting Rs 18000 for the inconvenience."
+TH-003,1,V002,vendor,Divya Narayan <divya@narayanchem.com>,2025-06-10 09:15,"Hello team, we are seeing some pressure on raw material imports due to port congestion at JNPT. For PO-2025-2011 (epoxy resin), we can deliver 80% on time, remaining 20% will be delayed by 5 days. Wanted to flag early so you can plan. We will absorb express freight cost on the delayed lot."
+TH-003,2,V002,buyer,Procurement,2025-06-10 12:00,"Thanks for the heads up, Divya. Please confirm revised dates in writing so we can inform production planning."
+TH-003,3,V002,vendor,Divya Narayan,2025-06-10 14:22,Confirmed dates: 80% qty on original date June 18. Remaining 20% on June 23. Express freight on our account. Credit note for any production downtime will be evaluated if impact occurs.
+TH-004,1,V003,vendor,Ramesh K <ramesh@krishnaelec.co.in>,2025-08-05 15:30,"Sir, copper prices have moved up 18% in last quarter. We need to pass a 6% revision on contactor line from October onwards. Request your consideration."
+TH-004,2,V003,buyer,Procurement,2025-08-07 10:00,"Ramesh, our benchmarks already show your pricing is 8% above market on that line. We cannot accept a further revision. If anything we need a reduction to stay competitive with your peers. Please revert with a counter-proposal."
+TH-004,3,V003,vendor,Ramesh K,2025-08-09 17:22,Understood sir. Let me discuss with management and come back with a volume-linked structure. Can we set up a call next week?
+TH-004,4,V003,buyer,Procurement,2025-08-11 09:00,"Call booked for August 14, 11 AM. Please come prepared with clear numbers."
+TH-005,1,V004,buyer,Procurement,2025-08-12 10:00,"Manoj, we have seen 2 consecutive POs delivered 4-6 days late. This is impacting our dispatch schedule. What is going on?"
+TH-005,2,V004,vendor,Manoj Gupta <manoj@guptapack.com>,2025-08-12 14:45,"Sir, we had a machine breakdown last month and recovery is taking longer than expected. Will share a recovery plan tomorrow."
+TH-005,3,V004,buyer,Procurement,2025-08-15 09:00,"Manoj, no plan received. Please share today."
+TH-005,4,V004,vendor,Manoj Gupta,2025-08-15 19:12,"Apologies for delay. Plan: new machine commissioned by Sept 15. Until then, we will split deliveries into 2 smaller lots to avoid big delays. Can we meet next week to discuss long-term?"
+TH-006,1,V004,vendor,Manoj Gupta,2025-09-05 11:00,"Sir, our contract auto-renews on November 1. Should I initiate formal paperwork from our side?"
+TH-006,2,V004,buyer,Procurement,2025-09-08 16:00,"Manoj, we are in the middle of vendor review. Will revert with decision by mid-October. Given recent delivery issues, we may need to discuss terms."
+TH-007,1,V005,buyer,Procurement,2025-07-18 11:30,"Mehta sir, we are running benchmarks and your MS sheet 2mm is priced at Rs 78/kg while market rates we are getting are Rs 66-68/kg from other quotes. Please justify or revise."
+TH-007,2,V005,vendor,Harish Mehta <harish@mehtasteel.in>,2025-07-25 10:00,"Sir, our pricing reflects quality. We cannot compare direct with cheaper sources."
+TH-007,3,V005,buyer,Procurement,2025-07-28 14:00,"Harish, we have been buying from these sources and chemistry reports match. Please provide evidence of quality premium or revise pricing."
+TH-007,4,V005,vendor,Harish Mehta,2025-08-05 18:00,"Sir, let me discuss internally."
+TH-007,5,V005,buyer,Procurement,2025-08-14 10:00,"Harish, its been 10 days. Where are we?"
+TH-008,1,V006,vendor,Sunil Prasad <sunil@bharathfast.com>,2025-06-25 09:00,"Team, being transparent upfront. Our Bengaluru facility is running at 94% utilization and we are seeing 6-8% shortfalls on large POs until our expansion comes online in Dec 2025. For July-Nov, please consider splitting orders with a secondary supplier. We can commit to 92% fulfillment consistently until then."
+TH-008,2,V006,buyer,Procurement,2025-06-26 15:00,Thanks for the heads up Sunil. Appreciate the honesty. We will adjust planning.
+TH-009,1,V007,buyer,Procurement,2025-07-02 10:30,"Team, we are seeing 2.8% defects on heavy canvas rolls which is above our 2% contractual limit. Please respond with corrective action."
+TH-009,2,V007,vendor,Rajendra S <rajendra@suryavanshi.in>,2025-07-08 11:00,"Sir, these things happen sometimes in canvas. We will look into it."
+TH-009,3,V007,buyer,Procurement,2025-07-14 09:00,"Rajendra, not acceptable response. Need formal CAPA in writing."
+TH-009,4,V007,vendor,Rajendra S,2025-07-20 22:18,"Sir, I can visit your office personally next week to close this. We can discuss things informally over dinner, and I can bring a small token of appreciation for your continued support. I am sure we can work this out without too much paperwork."
+TH-009,5,V007,buyer,Procurement,2025-07-21 08:45,"Rajendra, we conduct business strictly through formal channels. Please send CAPA in writing only. No informal meetings. Cc'ing our compliance head on all further correspondence."
+TH-010,1,V008,buyer,Procurement,2025-08-20 10:00,"Mr Shah, we have tracked 4 consecutive late deliveries in last 6 weeks averaging 9 days late. This is unacceptable."
+TH-010,2,V008,vendor,Jaydeep Shah <jd@shahengg.com>,2025-08-22 14:30,"Madam, our delays are because of your constant design changes. If your team could freeze drawings earlier we could plan better."
+TH-010,3,V008,buyer,Procurement,2025-08-23 09:00,"Mr Shah, I have reviewed - only 1 out of 4 POs had a design change, and that was agreed by both sides with revised dates. The other 3 had no changes from our side. Please do not deflect."
+TH-010,4,V008,vendor,Jaydeep Shah,2025-08-27 15:00,Market conditions are tough. We are trying our best. Let us see next quarter.
+TH-010,5,V008,buyer,Procurement,2025-08-28 10:00,"Mr Shah, we need a written recovery plan with specific actions and dates by Sept 1. Else we will need to relook at our relationship."
+TH-011,1,V008,buyer,Procurement,2025-09-03 08:30,"Mr Shah, QC found weld porosity in 5 frames from yesterdays lot. Defect rate now at 3.8% YTD. This is a safety concern for end applications."
+TH-011,2,V008,vendor,Jaydeep Shah,2025-09-08 19:00,Will look into.
+TH-011,3,V008,buyer,Procurement,2025-09-12 10:00,"Mr Shah, 5 days no response. Escalating to your director."
+TH-012,1,V009,buyer,Procurement,2025-08-01 10:00,"Mr Desai, third porosity complaint this quarter. Our rework cost is mounting. PO-2025-2041 alone cost us Rs 1.2 lakh in rework. Need action."
+TH-012,2,V009,vendor,Vikram Desai <vikram@desaicast.com>,2025-08-06 17:00,"Sir, we have had furnace issues. Will be fixed by August 15."
+TH-012,3,V009,buyer,Procurement,2025-08-22 10:00,"Mr Desai, today is August 22. Still not fixed. Latest delivery has 5.2% defects."
+TH-012,4,V009,vendor,Vikram Desai,2025-08-30 14:00,"Sir, delayed due to technician unavailability. Target now Sept 10."
+TH-012,5,V009,buyer,Procurement,2025-09-15 10:00,"Mr Desai, no update since Aug 30. Furnace status? Also 3 POs delivered late by 8+ days each this month. This is unsustainable."
+TH-012,6,V009,vendor,Vikram Desai,2025-09-22 20:00,Sir will send detailed update tomorrow.
+TH-013,1,V009,vendor,Vikram Desai,2025-09-18 10:00,"Sir, our contract is up for renewal on Nov 30. Should we initiate paperwork?"
+TH-013,2,V009,buyer,Procurement,2025-09-19 14:00,"Mr Desai, given the performance issues and unresolved quality problems, we will revert after our review committee meeting in October."
+TH-014,1,V010,buyer,Quality <quality@buildright.in>,2025-07-28 11:00,"Mr Patel, our material testing lab found that ABS enclosures from PO-2025-2048 test as lower grade than the ABS HI-10 certificate you provided. Flexural strength is 35 MPa actual vs 52 MPa certified. This is a serious compliance issue. Please explain urgently."
+TH-014,2,V010,vendor,Kalpesh Patel <kalpesh@patelplastics.in>,2025-08-04 16:00,Testing variation can happen.
+TH-014,3,V010,buyer,Quality,2025-08-05 09:00,"Mr Patel, 33% variance is not testing variation. Our NABL-accredited lab confirmed. Either certificate is wrong or material is substituted. Please respond formally."
+TH-014,4,V010,buyer,Quality,2025-08-18 09:00,"Mr Patel, 13 days no formal response. Last reminder before we escalate."
+TH-014,5,V010,vendor,Kalpesh Patel,2025-08-25 22:00,Sir we can offer 5% price discount on next order to compensate.
+TH-014,6,V010,buyer,Quality,2025-08-26 09:00,"Mr Patel, this is not a discount issue, this is a material authenticity issue. We need the actual material cert vs substitution explanation. Quality head has been looped in."
+TH-015,1,V010,buyer,Procurement,2025-09-10 10:00,"Mr Patel, PO-2025-2053 ordered 1000 pcs, received 820. 18% short. Please confirm balance delivery date."
+TH-015,2,V010,vendor,Kalpesh Patel,2025-09-15 19:00,Will confirm soon.
+TH-015,3,V010,buyer,Procurement,2025-09-22 10:00,"Mr Patel, no update in 7 days. This affects our production."
+TH-016,1,V003,buyer,Procurement,2025-06-05 10:00,"Ramesh, 2 contactors from PO-2025-2020 failed IR test. Please investigate."
+TH-016,2,V003,vendor,Ramesh K,2025-06-05 12:30,"Sir, sending replacement tomorrow. Will share RCA by Friday."
+TH-016,3,V003,vendor,Ramesh K,2025-06-07 14:00,"RCA attached. Issue at coil winding stage, SOP updated, 100% IR testing enforced for next 3 batches."
+TH-017,1,V007,buyer,Procurement,2025-08-10 10:00,"Rajendra, PO-2025-2035 delivery was due Aug 5. Today is Aug 10. Status?"
+TH-017,2,V007,vendor,Rajendra S,2025-08-15 18:00,Truck in transit.
+TH-017,3,V007,buyer,Procurement,2025-08-19 10:00,"Rajendra, no tracking info shared. When exactly?"
+TH-017,4,V007,vendor,Rajendra S,2025-08-21 22:00,Tomorrow for sure.
+TH-018,1,V001,vendor,Anil Rao,2025-09-10 09:00,"Dear team, proposing FY26 structure: annual volume commit of 8000 units across shafts and brackets, in return 4.5% rebate + priority allocation during peak. Delivery SLA to be enhanced to 98% on-time with auto-credit clause for misses."
+TH-018,2,V001,buyer,Procurement,2025-09-12 11:00,"Anil, this is exactly the kind of partnership we want. Scheduling with CFO next week. Appreciate the proactive approach."

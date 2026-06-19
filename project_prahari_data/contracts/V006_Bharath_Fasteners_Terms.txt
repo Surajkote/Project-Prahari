@@ -1,0 +1,19 @@
+SUPPLY AGREEMENT
+Between: BuildRight Manufacturing Pvt Ltd
+And: Bharath Fasteners Co
+GSTIN: 29AAKCB5678N1Z4
+
+Term: 2024-10-01 to 2026-09-30
+Annual Value: INR 2,100,000
+
+1. Supply: Fasteners as per purchase orders
+2. Payment: 30 days net from invoice
+3. Quality: Defect rate should stay under 2.5%. Breaches trigger 5 percent credit on bad invoices.
+4. Delivery: If delay exceeds 7 days, 0.5 percent per day penalty applies, max 10 percent of PO value.
+5. Termination: Either party can end with 45 days written notice.
+6. Renewal: This agreement auto-renews on 2026-09-01 for one year unless cancelled in writing 45 days before.
+7. Exclusivity: None.
+8. Governing Law: India, Bengaluru courts.
+
+Signed: BuildRight: __________  |  Bharath Fasteners Co: __________
+Date: 2024-10-01

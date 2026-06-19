@@ -1,0 +1,45 @@
+MASTER SUPPLY AGREEMENT
+
+This Master Supply Agreement ("Agreement") is entered into by and between:
+
+BuildRight Manufacturing Pvt Ltd, having its registered office at Plot 14, Hosur Road Industrial Estate, Bengaluru 560100 ("Buyer")
+
+AND
+
+Desai Castings Pvt Ltd, having its registered office at Kolhapur, Maharashtra, India, GSTIN 27AABCD6789R1Z1 ("Supplier")
+
+EFFECTIVE DATE: 2023-12-01
+EXPIRY DATE: 2025-11-30
+
+1. SCOPE OF SUPPLY
+The Supplier agrees to supply Cast Metal Parts to the Buyer as per purchase orders issued from time to time. The estimated annual contract value is INR 4,600,000.
+
+2. COMMERCIAL TERMS
+2.1 Payment Terms: Net 45 days from the date of invoice receipt, subject to goods acceptance.
+2.2 Taxes: All prices are exclusive of GST which shall be charged at applicable rates.
+2.3 Pricing shall remain firm for the Term, subject to clause 6.
+
+3. QUALITY STANDARDS
+3.1 The Supplier warrants that all goods supplied shall conform to the specifications and Quality Assurance Plan (QAP) mutually agreed.
+3.2 Defect Threshold: Cumulative defect rate across any quarter shall not exceed 3.0% of goods received. Breach of this threshold shall entitle Buyer to claim a 5% credit on affected invoices.
+
+4. DELIVERY OBLIGATIONS
+4.1 The Supplier shall deliver goods by the expected delivery date specified in the Purchase Order.
+4.2 Delays exceeding 10 days from expected delivery date shall trigger a liquidated damages claim of 0.5% of PO value per day of delay, capped at 10% of PO value.
+
+5. TERM AND RENEWAL
+5.1 This Agreement shall terminate on the Expiry Date and shall not auto-renew. Renewal requires execution of a fresh agreement.
+5.2 Either Party may terminate this Agreement for material breach with 60 days written notice if the breach is not cured within 30 days of notice.
+
+6. PRICE REVIEW
+Prices may be reviewed once per annum on mutual written agreement. Unilateral price revisions are not permitted.
+
+7. EXCLUSIVITY
+No exclusivity obligation applies to either Party.
+
+8. GOVERNING LAW
+This Agreement shall be governed by the laws of India. Disputes shall be subject to the exclusive jurisdiction of courts in Bengaluru.
+
+Signed for BuildRight Manufacturing Pvt Ltd: _________________
+Signed for Desai Castings Pvt Ltd: _________________
+Date: 2023-12-01
